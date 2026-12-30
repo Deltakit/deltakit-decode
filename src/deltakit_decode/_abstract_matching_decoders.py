@@ -110,7 +110,8 @@ class DecoderProtocol(Protocol):
         np.ndarray
             2D Array indicating logical flips of shape
             (number of shots, number of logicals). Each element is a 1
-            or 0.
+            or 0. Row ``i`` contains the predicted logical flips for the shot
+            in ``syndrome_batch[i]``.
         """
 
 
